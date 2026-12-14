@@ -88,8 +88,8 @@ def main():
     ]
 
     stats = []
-    fig = plt.figure(figsize=(7.25, 4.35))
-    gs = fig.add_gridspec(4, 5, width_ratios=[1.0, 1.0, 1.0, 0.12, 1.32], wspace=0.06, hspace=0.48)
+    fig = plt.figure(figsize=(7.25, 4.45))
+    gs = fig.add_gridspec(4, 5, width_ratios=[1.0, 1.0, 1.0, 0.22, 1.38], wspace=0.06, hspace=0.54)
 
     for r, (us, u, p_ours, p_b1, lbl_b1, p_b2, lbl_b2, why) in enumerate(cases):
         ev_fr = u["eval_frames"]
@@ -146,8 +146,17 @@ def main():
         ax.grid(axis="y", linestyle="--", linewidth=0.4, alpha=0.45)
         if r == 3:
             ax.set_xlabel("Frame index $t$", fontsize=5.8, labelpad=1.5, color="#0F172A")
-        ax.set_ylabel("IoU", fontsize=5.6, labelpad=2, color="#0F172A")
-        ax.legend(fontsize=4.9, loc="lower left", frameon=True, facecolor="white", framealpha=0.88, edgecolor="none", handlelength=1.3)
+        ax.set_ylabel("IoU", fontsize=5.6, labelpad=2.0, color="#0F172A")
+        ax.legend(
+            fontsize=4.55,
+            loc="lower left",
+            bbox_to_anchor=(-0.03, 1.01),
+            ncol=3,
+            frameon=False,
+            handlelength=1.15,
+            handletextpad=0.3,
+            columnspacing=0.65,
+        )
 
     out = os.path.join(ROOT, "manuscript", "figs", "fig_qual_r1.pdf")
     plt.savefig(out, bbox_inches="tight")

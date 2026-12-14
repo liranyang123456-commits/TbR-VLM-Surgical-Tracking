@@ -160,7 +160,7 @@ def main():
     \filldraw[fill=cForest!14, draw=cForest!85!black, line width=0.55pt] (0,0) ellipse [x radius=0.86, y radius=0.38];
   \end{scope}
 \end{scope}
-\node[font=\fontsize{4.65}{5.45}\selectfont, text=cInk, align=center] at (1.54,0.48) {\textcolor{cForest}{\textbf{solid:}} ellipse box $b'_k$ \; \textcolor{cCrimson}{\textbf{dashed:}} corners\\[-0.5pt]\textcolor{cSub}{chirality-preserving $\mathrm{SO}(2)$ + photometric}};
+\node[font=\fontsize{4.35}{5.15}\selectfont, text=cInk, align=center] at (1.54,0.48) {\textcolor{cForest}{\textbf{solid:}} ellipse box $b'_k$ \; \textcolor{cCrimson}{\textbf{dashed:}} corners\\[-0.5pt]\textcolor{cSub}{chirality-preserving $\mathrm{SO}(2)$ + photometric}};
 """
     # Panel (b): 2 x 4 grid of the 8 adaptation views
     slot, gap = 1.28, 0.14

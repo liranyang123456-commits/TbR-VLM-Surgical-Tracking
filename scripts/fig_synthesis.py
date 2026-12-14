@@ -180,25 +180,27 @@ def main():
     ax = axes[3]
     # (fps_bs1, macro4_mean, fail_pct, label, color, tx, ty, ha)
     pts = [
-        (2.4, P["full"]["macro4_mean"], P["full"]["macro4_fail_rate"], "Ours (Unified)\n2.6% fail", "#B8252B", 0.50, 0.836, "left"),
-        (3.8, P["dam4sam_vlm"]["macro4_mean"], P["dam4sam_vlm"]["macro4_fail_rate"], "Ours (1-Eng.)", "#E07A5F", 5.8, 0.812, "left"),
-        (5.0, P["dam4sam"]["macro4_mean"], P["dam4sam"]["macro4_fail_rate"], "DAM4SAM", "#2A9D8F", 1.05, 0.722, "center"),
-        (5.0, P["samurai"]["macro4_mean"], P["samurai"]["macro4_fail_rate"], "SAMURAI", "#1D5B9B", 8.0, 0.762, "left"),
-        (0.53, P["vlm"]["macro4_mean"], P["vlm"]["macro4_fail_rate"], "TbR-VLM\nalone", "#D97706", 0.56, 0.566, "center"),
+        (2.4, P["full"]["macro4_mean"], P["full"]["macro4_fail_rate"], "Ours (Unified)\n2.6% fail", "#B8252B", 0.40, 0.850, "left"),
+        (3.8, P["dam4sam_vlm"]["macro4_mean"], P["dam4sam_vlm"]["macro4_fail_rate"], "Ours (1-Eng.)", "#E07A5F", 6.8, 0.812, "left"),
+        (5.0, P["dam4sam"]["macro4_mean"], P["dam4sam"]["macro4_fail_rate"], "DAM4SAM", "#2A9D8F", 1.15, 0.722, "center"),
+        (5.0, P["samurai"]["macro4_mean"], P["samurai"]["macro4_fail_rate"], "SAMURAI", "#1D5B9B", 8.6, 0.762, "left"),
+        (0.53, P["vlm"]["macro4_mean"], P["vlm"]["macro4_fail_rate"], "TbR-VLM\nalone", "#D97706", 0.56, 0.568, "center"),
         (22.0, P["ostrack"]["macro4_mean"], P["ostrack"]["macro4_fail_rate"], "OSTrack", "#8C5E3C", 13.5, 0.698, "right"),
-        (39.0, P["csrt"]["macro4_mean"], P["csrt"]["macro4_fail_rate"], "CSRT\n(39 fps)", "#64748B", 36.0, 0.612, "center"),
+        (39.0, P["csrt"]["macro4_mean"], P["csrt"]["macro4_fail_rate"], "CSRT\n(39 fps)", "#64748B", 31.0, 0.618, "left"),
     ]
     ax.axvline(25.0, color="#DC2626", lw=0.75, ls="--", alpha=0.75)
-    ax.text(22.5, 0.506, "25 fps\nreal-time", fontsize=4.7, color="#DC2626", ha="right")
+    ax.text(21.5, 0.506, "25 fps\nreal-time", fontsize=4.65, color="#DC2626", ha="right",
+            bbox=dict(facecolor="white", edgecolor="none", pad=0.3, alpha=0.88))
     for fps_v, iou_v, fail_v, lbl, col, tx, ty, ha in pts:
         sz = max(24.0, 110.0 - 4.0 * fail_v)   # larger bubble = safer (lower failure rate)
         ax.scatter([fps_v], [iou_v], s=sz, color=col, alpha=0.82, edgecolors="#0F172A", linewidths=0.5, zorder=4)
-        ax.text(tx, ty, lbl, fontsize=4.7, ha=ha, va="center", color=col,
-                fontweight="bold" if "Ours (Unified)" in lbl else "normal")
+        ax.text(tx, ty, lbl, fontsize=4.65, ha=ha, va="center", color=col,
+                fontweight="bold" if "Ours (Unified)" in lbl else "normal",
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.3, alpha=0.85), zorder=5)
 
     ax.set_xscale("log")
-    ax.set_xlim(0.32, 68.0)
-    ax.set_ylim(0.49, 0.875)
+    ax.set_xlim(0.32, 92.0)
+    ax.set_ylim(0.49, 0.885)
     ax.set_xlabel("Sequential speed (fps, log)", fontsize=5.9, color="#0F172A")
     ax.set_ylabel("4-benchmark mean IoU", fontsize=5.9, color="#0F172A", labelpad=2)
     ax.set_title("d  Speed\u2013accuracy\u2013safety", loc="left", fontsize=6.9, fontweight="bold", color="#0F172A", pad=5)
