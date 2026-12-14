@@ -1,0 +1,119 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "before": {
+    "util_pct": 0,
+    "mem_used_mb": 1807,
+    "mem_total_mb": 24463
+  },
+  "full_config": "ShyA0_sr3_672_s48_t30_pk_L",
+  "config": {
+    "K": 8,
+    "S": 48,
+    "lr": 0.0001,
+    "scale": 3.0,
+    "side": 672,
+    "translate": 0.3,
+    "n_frames": 24
+  },
+  "endovis/v1_prograsp_forceps_1": {
+    "size": [
+      512,
+      512
+    ],
+    "kind": "instrument",
+    "adapter": "instrument_EV17_sr",
+    "adapt_s": 67.0735700998921,
+    "vlm_s_per_frame": 1.8149840541688416,
+    "vlm_modes": {
+      "crop": 24
+    },
+    "engine_s_per_frame": 0.11205402083093456,
+    "engine_modes": {
+      "sam2": 24
+    },
+    "engine_vlm_calls": 0,
+    "engine": "sam2_full"
+  },
+  "trackves20/EV1": {
+    "size": [
+      736,
+      576
+    ],
+    "kind": "region",
+    "adapter": "tissue_ALL_sr",
+    "adapt_s": 70.5960875999881,
+    "vlm_s_per_frame": 1.970876004168531,
+    "vlm_modes": {
+      "crop": 24
+    },
+    "engine_s_per_frame": 0.11292017916760717,
+    "engine_modes": {
+      "sam2": 24
+    },
+    "engine_vlm_calls": 0,
+    "engine": "sam2_full"
+  },
+  "trackves20/IV1": {
+    "size": [
+      1280,
+      720
+    ],
+    "kind": "region",
+    "adapter": "tissue_ALL_sr",
+    "adapt_s": 63.50465559994336,
+    "vlm_s_per_frame": 1.9795142333362794,
+    "vlm_modes": {
+      "full": 9,
+      "crop": 15
+    },
+    "engine_s_per_frame": 0.11987460416761071,
+    "engine_modes": {
+      "sam2": 24
+    },
+    "engine_vlm_calls": 0,
+    "engine": "sam2_full"
+  },
+  "surgt/test_case_1_1": {
+    "size": [
+      1280,
+      1024
+    ],
+    "kind": "patch",
+    "adapter": "tissue_ALL_sr",
+    "adapt_s": 89.06858329998795,
+    "vlm_s_per_frame": 1.898207237502599,
+    "vlm_modes": {
+      "crop": 24
+    },
+    "engine_s_per_frame": 0.025329179169299703,
+    "engine_modes": {
+      "csrt": 24
+    },
+    "engine_vlm_calls": 0,
+    "engine": "csrt"
+  },
+  "chess/captured_photos1": {
+    "size": [
+      1920,
+      1080
+    ],
+    "kind": "region",
+    "adapter": "instrument_EV17_sr",
+    "adapt_s": 106.1934766001068,
+    "vlm_s_per_frame": 1.8793732291669585,
+    "vlm_modes": {
+      "crop": 24
+    },
+    "engine_s_per_frame": 0.13507753749824283,
+    "engine_modes": {
+      "sam2": 24
+    },
+    "engine_vlm_calls": 0,
+    "engine": "sam2_full"
+  },
+  "after": {
+    "util_pct": 88,
+    "mem_used_mb": 12943,
+    "mem_total_mb": 24463
+  }
+}

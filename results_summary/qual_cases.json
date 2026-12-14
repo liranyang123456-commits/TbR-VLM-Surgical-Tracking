@@ -1,0 +1,46 @@
+[
+  {
+    "set": "trackves60",
+    "seq": "EV2",
+    "rule": "60-frame vascular drift rescue",
+    "ours_mean": 0.8000164660289253,
+    "ours_lost_frac": 0.0,
+    "baseline": "sam 2.1-l",
+    "baseline_label": "SAM 2.1-L",
+    "baseline_mean": 0.2587744589381394,
+    "baseline_lost_frac": 0.6779661016949152
+  },
+  {
+    "set": "endovis",
+    "seq": "v1_prograsp_forceps_2",
+    "rule": "instrument disappearance & verified VLM re-entry",
+    "ours_mean": 0.7295325514830023,
+    "ours_lost_frac": 0.11475409836065574,
+    "baseline": "samurai",
+    "baseline_label": "SAMURAI",
+    "baseline_mean": 0.6757072122418659,
+    "baseline_lost_frac": 0.09836065573770492
+  },
+  {
+    "set": "surgt",
+    "seq": "test_case_1_4",
+    "rule": "boundaryless surface-patch deformation",
+    "ours_mean": 0.919198859079609,
+    "ours_lost_frac": 0.0,
+    "baseline": "dam4sam",
+    "baseline_label": "DAM4SAM",
+    "baseline_mean": 0.2946222494503396,
+    "baseline_lost_frac": 0.46464646464646464
+  },
+  {
+    "set": "surgt",
+    "seq": "test_case_5_3",
+    "rule": "lowest-scoring surgical unit (3.8x mucosal folding)",
+    "ours_mean": 0.18606466984272446,
+    "ours_lost_frac": 0.7373737373737373,
+    "baseline": "dam4sam",
+    "baseline_label": "DAM4SAM",
+    "baseline_mean": 0.25977448807041825,
+    "baseline_lost_frac": 0.0
+  }
+]

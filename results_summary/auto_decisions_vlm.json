@@ -1,0 +1,566 @@
+{
+ "bias": {
+  "category": 2.3449999999997795,
+  "category_interval": [
+   1.0199999999998077,
+   3.6699999999997512
+  ],
+  "kind": -0.2550000000001651,
+  "kind_interval": [
+   -0.8600000000001522,
+   0.349999999999822
+  ]
+ },
+ "surgt": {
+  "test_case_1_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_1_2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_1_3": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_1_4": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_2_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_2_2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_2_3": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_2_4": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_3_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_3_2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_3_3": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_3_4": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_4_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_4_2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_4_3": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_4_4": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_5_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_5_2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_5_3": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  },
+  "test_case_5_4": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "patch"
+  }
+ },
+ "trackves20": {
+  "EV1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV1": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV4": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV5": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV6": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  }
+ },
+ "trackves60": {
+  "EV1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV1": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV4": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV5": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV6": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  }
+ },
+ "trackves_long": {
+  "EV1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV2": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "EV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV1": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV4": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV5": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  },
+  "IV6": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "tissue",
+   "truth_kind": "region"
+  }
+ },
+ "endovis": {
+  "v1_prograsp_forceps_1": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v1_prograsp_forceps_2": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v1_ultrasound_probe_4": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v2_prograsp_forceps_1": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v2_prograsp_forceps_2": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v2_ultrasound_probe_4": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v3_large_needle_driver_4": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v3_large_needle_driver_5": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v4_prograsp_forceps_1": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v4_large_needle_driver_4": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v4_large_needle_driver_5": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v5_bipolar_forceps_3": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v5_vessel_sealer_6": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v6_prograsp_forceps_1": {
+   "category": "tissue",
+   "kind": "patch",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v6_large_needle_driver_4": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v6_large_needle_driver_5": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v7_bipolar_forceps_3": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v7_vessel_sealer_6": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v8_bipolar_forceps_3": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v8_monopolar_curved_scissors_8": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v10_large_needle_driver_3": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  },
+  "v10_large_needle_driver_5": {
+   "category": "instrument",
+   "kind": "instrument",
+   "scene": "surgical",
+   "truth_category": "instrument",
+   "truth_kind": "instrument"
+  }
+ },
+ "chess": {
+  "captured_photos1": {
+   "category": "instrument",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos2": {
+   "category": "instrument",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos3": {
+   "category": "instrument",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos4": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos5": {
+   "category": "instrument",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos6": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos7": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos8": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos9": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "captured_photos10": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  },
+  "capture_photos11": {
+   "category": "tissue",
+   "kind": "region",
+   "scene": "other",
+   "truth_category": "rigid",
+   "truth_kind": "region"
+  }
+ },
+ "uses_scene_question": true
+}

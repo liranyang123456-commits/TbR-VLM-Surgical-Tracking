@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.mp4
+*.avi
+results/*.json
+logs/
+outputs/
