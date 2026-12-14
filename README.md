@@ -30,8 +30,8 @@ Our unified **Morphology-Routed Dual-Memory & Verified VLM Tracker** integrates:
 | **EndoVis 2017** | 22 robotic instruments (9 videos) | `0.412 -> 0.680` | `0.848` | `0.876` | `0.897` | `0.353` | **`0.917`** (`17` off) |
 | **SurgT** | 20 deforming surface patches | `0.012 -> 0.276` | `0.472` | `0.505` | `0.479` | **`0.654`** | **`0.654`** |
 | **Chessboard-11** | 11 out-of-domain planar seqs | `0.060 -> 0.826` | `0.821` | `0.826` | `0.822` | `0.484` | **`0.826`** |
-| **Cholec80-40** | 40 external 1 fps clips (2,360 fr.) | `0.286 -> 0.442` | — | — | `0.441` | — | **`0.633`** (`0.642` 1-Eng.) |
-| **4-Set Macro-Mean** | 48 primary units (`Mean ± SD`) | `0.638 ± 0.247` | `0.730 ± 0.172` | `0.767 ± 0.176` | `0.764 ± 0.193` | `0.566 ± 0.184` | **`0.814 ± 0.114`** |
+| **Cholec80-40** | 40 external 1 fps clips (2,360 fr.) | `0.286 -> 0.442` | — | `0.641` | `0.441` | — | **`0.632`** (`0.642` 1-Eng.) |
+| **4-Set Macro-Mean** | 48 primary units (`Mean ± SD`) | `0.638 ± 0.249` | `0.748 ± 0.185` | `0.767 ± 0.176` | `0.764 ± 0.193` | `0.565 ± 0.184` | **`0.814 ± 0.114`** |
 
 Across all 48 primary test units, isolating Verified TbR-VLM rescue against VLM-muted dual-memory engines yields a statistically significant paired improvement (`15 wins, 5 losses, Wilcoxon p = 0.028`; 60-frame horizon: `16 wins, 4 losses, p = 0.0097`; 33-case clustered: `p = 0.016`), recovers `100% (13/13)` of clinician-reviewed physical re-entries, and reduces absent-frame false boxes by `33.3% (32/48)` with zero added visible severe errors.
 
